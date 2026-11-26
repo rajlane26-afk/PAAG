@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+ <xs:element name="autoa">
+     <xs.element nameP="autoak" maxCurs="unbounded">
+            <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="marka" type="xs:string"/>
+                <xs:element name="modeloa" type="xs:string"/>
+                <xs:element name="kilometrajea" type="xs:integer"/>
+                <xs:element name="urteak" type="xs:integer"/>
+
+
+            </xs:sequence>
+            <xs:atribute name="joko" type="xs:string" use="requiered"/>
+         </xs:complexType>
+     </xs:element>
+ </xs:element>
+</xs:schema>

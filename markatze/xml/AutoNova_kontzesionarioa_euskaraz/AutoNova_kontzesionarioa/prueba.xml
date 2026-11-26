@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autoak xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="autoak.xsd">
+    <autoa mota="Kamioia">
+        <marka>BMW</marka>
+        <modeloa>Serie 3</modeloa>
+        <kilometrajea>100000</kilometrajea>
+        <urteak>2008</urteak>
+    </autoa>
+    <autoa mota="Turismoa">
+        <marka>Audi</marka>
+        <modeloa>A3</modeloa>
+        <kilometrajea>80000</kilometrajea>
+        <urteak>2015</urteak>
+    </autoa>
+</autoak>

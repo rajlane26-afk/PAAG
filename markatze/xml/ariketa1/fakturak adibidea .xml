@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fakturak>
+    <faktura zenbakia="2026/001">
+        <data>2026-11-24</data>
+        
+        <bezeroa ifk_nan="B20123456">
+            <izena>Gipuzkoako Teknologia S.L.</izena>
+            <helbidea>Askatasunaren hiribidea, 15</helbidea>
+            <herria>Donostia</herria>
+        </bezeroa>
+        
+        <lerroak>
+            <lerroa>
+                <kopurua>2</kopurua>
+                <azalpena>Web diseinua eta garapena</azalpena>
+                <prezioa>500.00</prezioa>
+                <zenbatekoa>1000.00</zenbatekoa>
+            </lerroa>
+            <lerroa>
+                <kopurua>1</kopurua>
+                <azalpena>Ostatu zerbitzua (Urtekoa)</azalpena>
+                <prezioa>150.00</prezioa>
+                <zenbatekoa>150.00</zenbatekoa>
+            </lerroa>
+        </lerroak>
+        
+        <baldintzak>Ordainketa 30 egunera egingo da.</baldintzak>
+        
+        <laburpena>
+            <guztira>1150.00</guztira>
+            <bez ehunekoa="21">241.50</bez>
+            <ordaintzeko_guztira>1391.50</ordaintzeko_guztira>
+        </laburpena>
+    </faktura>
+</fakturak>

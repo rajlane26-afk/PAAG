@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="eu" data-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTA bilduma — Zeregina</title><style>
+:root{--bg:#0d0b14;--card:#17131f;--text:#ece8f4;--muted:#a59fb5;--line:#2c2538;--pink:#ff3d8b;--cyan:#22d3ee;--orange:#ff9f1c;--green:#4ade80;--code:#0a0810}
+[data-theme=light]{--bg:#f6f3fa;--card:#fff;--text:#1d1828;--muted:#625a72;--line:#e2dbec;--pink:#d6246e;--cyan:#0e8fa8;--orange:#c96f00;--green:#15803d;--code:#1b1625}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif;transition:background .2s,color .2s}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 60px}
+header{background:linear-gradient(135deg,#2a0b3d 0%,#7a1450 45%,#ff6a3d 80%,#ffb347 100%);color:#fff;padding:48px 20px 40px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.25) 0 2px,transparent 2px 40px);opacity:.35}
+header .wrap{padding-bottom:0}
+.tag{display:inline-block;background:rgba(0,0,0,.35);padding:3px 12px;border-radius:999px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+h1{font:900 italic clamp(2rem,6vw,3.4rem)/1.05 Impact,"Arial Black",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:14px 0 8px;text-shadow:3px 3px 0 rgba(0,0,0,.45)}
+.sub{opacity:.92;max-width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25);padding:4px 12px;border-radius:8px;font-size:.88rem}
+.stars{color:#ffd166;letter-spacing:2px}
+#theme{position:fixed;top:14px;right:14px;z-index:9;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 14px;cursor:pointer;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-top:22px}
+h2{margin:0 0 12px;font-size:1.3rem;display:flex;gap:10px;align-items:center}
+h2 .n{background:var(--pink);color:#fff;border-radius:8px;min-width:30px;height:30px;display:inline-grid;place-items:center;font-size:.95rem}
+code{background:rgba(127,127,127,.15);padding:1px 6px;border-radius:5px;font:.9em ui-monospace,Consolas,monospace}
+pre{background:var(--code);color:#e6e1f0;border-radius:10px;padding:16px;overflow-x:auto;font:.88rem/1.55 ui-monospace,Consolas,monospace;border-left:4px solid var(--cyan)}
+pre .sep{color:#ff3d8b;font-weight:700}
+.term{border-left-color:var(--green)}
+.term b{color:#4ade80}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.93rem}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
+.formula{font:600 1.05rem ui-monospace,Consolas,monospace;background:linear-gradient(90deg,rgba(255,61,139,.15),rgba(34,211,238,.15));border-radius:10px;padding:14px;text-align:center;margin:12px 0}
+.note{border-left:4px solid var(--orange);background:rgba(255,159,28,.08);padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.key{border:2px solid var(--pink);box-shadow:0 0 0 4px rgba(255,61,139,.12)}
+.key ol>li{margin-bottom:12px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+.muted{color:var(--muted);font-size:.9rem}
+footer{text-align:center;color:var(--muted);font-size:.85rem;margin-top:30px}
+</style></head>
+<body><button id="theme" type="button">☀️ LIGHT</button>
+
+<header><div class="wrap">
+<span class="tag">Programazioa · PAAG 1 · Proba-ariketa</span>
+<h1>GTA bilduma</h1>
+<p class="sub">Bideojoko-denda batek GTA sagaren bilduma osoa saltzen du. Zure lana: jokoen datuak fitxategitik irakurri, bistaratu eta kudeatuko dituen kontsola-programa egitea.</p>
+<div class="chips">
+<span class="chip">Zailtasuna <span class="stars">★★☆☆☆</span></span>
+<span class="chip">.NET 8 · Visual Studio 2022</span>
+<span class="chip">Kontsola-aplikazioa</span>
+</div></div></header>
+<main class="wrap">
+
+<section><h2><span class="n">1</span>Datu-fitxategia: <code>jokoak.txt</code></h2>
+<p>Lerro bakoitza joko bat da. Eremuak marratxo batez (<code>-</code>) bereizita daude:</p>
+<pre>GTA III<span class="sep">-</span>Claude<span class="sep">-</span>GTA3_PS2<span class="sep">-</span>true<span class="sep">-</span>2001/10/22<span class="sep">-</span>24,95€
+GTA Vice City<span class="sep">-</span>Tommy Vercetti<span class="sep">-</span>GTAVC_PS2<span class="sep">-</span>true<span class="sep">-</span>2002/10/29<span class="sep">-</span>29,90€
+GTA San Andreas<span class="sep">-</span>Carl Johnson<span class="sep">-</span>GTASA_PS2<span class="sep">-</span>true<span class="sep">-</span>2004/10/26<span class="sep">-</span>45,50€
+GTA Liberty City Stories<span class="sep">-</span>Toni Cipriani<span class="sep">-</span>GTALCS_PSP<span class="sep">-</span>false<span class="sep">-</span>2005/10/24<span class="sep">-</span>12,30€
+GTA IV<span class="sep">-</span>Niko Bellic<span class="sep">-</span>GTA4_PS3<span class="sep">-</span>true<span class="sep">-</span>2008/04/29<span class="sep">-</span>15,20€
+GTA Chinatown Wars<span class="sep">-</span>Huang Lee<span class="sep">-</span>GTACW_NDS<span class="sep">-</span>false<span class="sep">-</span>2009/03/17<span class="sep">-</span>18,75€
+GTA V<span class="sep">-</span>Michael/Franklin/Trevor<span class="sep">-</span>GTA5_PS3<span class="sep">-</span>true<span class="sep">-</span>2013/09/17<span class="sep">-</span>19,99€
+GTA VI<span class="sep">-</span>Lucia/Jason<span class="sep">-</span>GTA6_PS5<span class="sep">-</span>true<span class="sep">-</span>2026/11/19<span class="sep">-</span>79,99€</pre>
+<table>
+<tr><th>#</th><th>Eremua</th><th>Adibidea</th><th>C# mota (proposamena)</th></tr>
+<tr><td>1</td><td>Izenburua</td><td>GTA San Andreas</td><td><code>string</code></td></tr>
+<tr><td>2</td><td>Protagonista(k)</td><td>Carl Johnson</td><td><code>string</code></td></tr>
+<tr><td>3</td><td>Kodea (bakarra)</td><td>GTASA_PS2</td><td><code>string</code></td></tr>
+<tr><td>4</td><td>Saga nagusikoa da?</td><td>true / false</td><td><code>bool</code></td></tr>
+<tr><td>5</td><td>Argitaratze-data</td><td>2004/10/26</td><td><code>DateTime</code></td></tr>
+<tr><td>6</td><td>Oinarri-balioa</td><td>45,50€</td><td><code>decimal</code></td></tr>
+</table>
+<p class="muted"><code>true</code> = zenbakidun joko nagusia (III, IV, V...). <code>false</code> = <em>spin-off</em>-a (eskuko kontsoletarako jokoak: PSP, Nintendo DS). Datak benetakoak dira (Ipar Amerikako argitalpena); balioak asmatuak.</p>
+</section>
+
+<section><h2><span class="n">2</span>Kalkulua: <code>KalkulatuBildumaBalioa()</code></h2>
+<p>Joko klasikoek balioa irabazten dute urteekin. Argitaratu zenetik igarotako urte bakoitzeko:</p>
+<ul><li><strong>Saga nagusiko</strong> jokoek <strong>3,00€</strong> gehitzen dute.</li>
+<li><strong>Spin-off</strong>-ek <strong>1,50€</strong> gehitzen dute.</li></ul>
+<div class="formula">balioa = (urteak × gehikuntza) + oinarri-balioa<br><span class="muted">urteak = aurtengo urtea − argitaratze-urtea</span></div>
+<table>
+<tr><th>Jokoa</th><th>Kalkulua (2026an)</th><th>Emaitza</th></tr>
+<tr><td>GTA San Andreas</td><td>2026 − 2004 = 22 → (22 × 3,00) + 45,50</td><td><strong>111,50€</strong></td></tr>
+<tr><td>GTA Liberty City Stories</td><td>2026 − 2005 = 21 → (21 × 1,50) + 12,30</td><td><strong>43,80€</strong></td></tr>
+<tr><td>GTA VI</td><td>2026 − 2026 = 0 → (0 × 3,00) + 79,99</td><td><strong>79,99€</strong></td></tr>
+</table>
+<p class="muted">Erabili <code>DateTime.Now.Year</code>, ez idatzi 2026 eskuz: datorren urtean ere ondo ibili behar du.</p>
+</section>
+
+<section><h2><span class="n">3</span>Menua</h2>
+<pre class="term"><b>========== GTA BILDUMA ==========</b>
+ 1. Erakutsi joko guztien datuak
+ 2. Kalkulatu joko baten bilduma-balioa
+ 3. Gehitu joko bat
+ 4. Ezabatu joko bat
+ 0. Irten
+Aukeratu: _</pre>
+<ul>
+<li><strong>1</strong> — Joko bakoitzaren datu guztiak, txukun (taula itxurako lerroak).</li>
+<li><strong>2</strong> — Kodea eskatu (adib. <code>GTASA_PS2</code>) eta haren aurtengo bilduma-balioa erakutsi. Kodea ez badago, mezu bat.</li>
+<li><strong>3</strong> — Eremu guztiak eskatu eta joko berria gehitu. Kodea errepikatuta badago, ez gehitu.</li>
+<li><strong>4</strong> — Kodea eskatu eta jokoa ezabatu.</li>
+<li>Gehitu edo ezabatu ondoren, <strong>fitxategia eguneratu</strong> behar da (programa berriz irekitzean aldaketak mantendu daitezen).</li>
+</ul>
+<div class="note"><strong>Araua:</strong> erabili orain arte ikasitakoa (aldagaiak, baldintzak, begiztak, metodoak, arrayak edo <code>List&lt;T&gt;</code>, fitxategiak eta salbuespenak). <strong>Ez sortu <code>class</code> edo <code>struct</code> berririk</strong>: dena <code>Program.cs</code>-n.</div>
+<details><summary>💡 Pistak (blokeatuta bazaude bakarrik)</summary>
+<ul>
+<li>Lerro bat zatitzeko: <code>string[] zatiak = lerroa.Split('-');</code></li>
+<li>Data: <code>DateTime.ParseExact(zatiak[4], "yyyy/MM/dd", CultureInfo.InvariantCulture)</code></li>
+<li>Balioa (koma hamartarra + €): <code>decimal.Parse(zatiak[5].Replace("€", ""), new CultureInfo("es-ES"))</code></li>
+<li>Idazteko berriz: <code>balioa.ToString("0.00", new CultureInfo("es-ES")) + "€"</code></li>
+<li>Ez ahaztu: <code>using System.Globalization;</code></li>
+</ul></details>
+</section>
+
+<section class="key"><h2><span class="n">4</span>Hausnarketa ⭐ (garrantzitsuena)</h2>
+<p>Programa amaitu ondoren, erantzun idatziz <code>hausnarketa.txt</code> fitxategi batean. Ez dago erantzun “zuzenik”: zure esperientzia kontatu.</p>
+<ol>
+<li><strong>Non gorde dituzu datuak?</strong> Zenbat aldagai (array, zerrenda...) behar izan dituzu? Nola dakizu posizio bateko izenburua eta beste aldagai bateko data <em>joko berekoak</em> direla?</li>
+<li><strong>Eremu berria: hiria.</strong> Dendak joko bakoitzaren hiria ere gorde nahi du. Gehitu fitxategian eta programan, eta <strong>egin proba</strong>:
+<table><tr><th>Jokoa</th><th>Hiria</th></tr>
+<tr><td>III, Liberty City Stories, IV, Chinatown Wars</td><td>Liberty City</td></tr>
+<tr><td>Vice City</td><td>Vice City</td></tr>
+<tr><td>San Andreas</td><td>San Andreas</td></tr>
+<tr><td>V</td><td>Los Santos</td></tr>
+<tr><td>VI</td><td>Leonida</td></tr></table>
+Zenbat lekutan aldatu behar izan duzu kodea? Zerrendatu (metodoak, lerroak...).</li>
+<li><strong>Ezabatzean</strong>, zenbat aldagai aldatu behar dituzu? Zer gertatuko litzateke bat ahaztuko bazenu? Egin proba eta azaldu zer ikusi duzun.</li>
+<li><strong>Mota berria:</strong> dendak <em>DLC</em>-ak ere saldu nahi ditu (adib. <em>The Lost and Damned</em>), urteko 2,25€-rekin. Nola aldatuko zenuke <code>true/false</code> eremua eta kalkulua?</li>
+<li>Joko <em>oso bat</em> jasotzen duen metodo bat idatzi beharko bazenu (adib. <code>ErakutsiJokoa(...)</code>), zenbat parametro izango lituzke? Eta hiria gehitu ondoren?</li>
+</ol>
+<p class="muted">Gorde erantzunak: hurrengo gaian berriro erabiliko ditugu.</p>
+</section>
+
+<section><h2><span class="n">5</span>Entrega eta ebaluazioa</h2>
+<p>Igo: <code>Program.cs</code> + <code>jokoak.txt</code> (hiriarekin) + <code>hausnarketa.txt</code>.</p>
+<table>
+<tr><th>Irizpidea</th><th>Puntuak</th></tr>
+<tr><td>Fitxategia irakurri eta eremuak ondo bihurtu (<code>bool</code>, <code>DateTime</code>, <code>decimal</code>)</td><td>2</td></tr>
+<tr><td>1. aukera: datu guztiak txukun erakutsi</td><td>1</td></tr>
+<tr><td>2. aukera: bilduma-balioa ondo kalkulatuta (nagusia / spin-off, urte aldakorra)</td><td>1.5</td></tr>
+<tr><td>3. eta 4. aukerak: gehitu eta ezabatu, kode errepikatua / ez dagoena kudeatuta</td><td>2</td></tr>
+<tr><td>Aldaketak fitxategian gorde</td><td>0.5</td></tr>
+<tr><td>Kodearen kalitatea: metodoak, izen argiak, salbuespenak kudeatuta</td><td>1</td></tr>
+<tr><td>Hausnarketa: 5 galderak, hiriaren proba eginda</td><td>2</td></tr>
+</table>
+</section>
+<footer>Ariketa didaktikoa. GTA eta Grand Theft Auto Rockstar Gamesen marka erregistratuak dira.</footer>
+</main>
+
+<script>
+const b=document.getElementById('theme');
+function set(t){document.documentElement.dataset.theme=t;b.textContent=t==='dark'?'☀️ LIGHT':'🌙 DARK';try{localStorage.setItem('gta-theme',t)}catch(e){}}
+let t='dark';try{t=localStorage.getItem('gta-theme')||'dark'}catch(e){}
+set(t);b.onclick=()=>set(document.documentElement.dataset.theme==='dark'?'light':'dark');
+</script></body></html>

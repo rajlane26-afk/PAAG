@@ -1,0 +1,19 @@
+prueba.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCKTYPE autoaK> [
+<!ELEMENT autoaK (autoa+)>
+<!ELEMENT autoa (marka,modeloa,kilometrajea,urteak)>
+<!ATLIST ibilgailu mota  CURTEAK #require>
+<!ELEMENT marka (#PCDATA)>
+<!ELEMENT modeloa (#PCDATA)>
+<!ELEMENT  kilometrajea (#PCDATA)>
+<!ELEMENT  urteak (#PCDATA)>
+]
+<autoa>
+    <ibilgailu mota="camioia">
+    <marka>BMW</marka>
+    <modeloa>familiarra</modeloa>
+    <kilometrajea>100k</kilometrajea>
+    <urteak>2008</urteak> 
+
+</autoa>

@@ -1,0 +1,15 @@
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\bin\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.exe
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\bin\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.deps.json
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\bin\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.runtimeconfig.json
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\bin\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.dll
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\bin\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.pdb
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.AssemblyInfoInputs.cache
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.AssemblyInfo.cs
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.dll
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\refint\Ariketa_gta_Rida_Ajlane_Touhane.dll
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.pdb
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\Ariketa_gta_Rida_Ajlane_Touhane.genruntimeconfig.cache
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\ref\Ariketa_gta_Rida_Ajlane_Touhane.dll
+C:\Users\user\Documents\2 ebaulaketa\programazio\gta\Ariketa_gta_Rida_Ajlane_Touhane\Ariketa_gta_Rida_Ajlane_Touhane\obj\Debug\net10.0\Ariketa_.FB56F80E.Up2Date

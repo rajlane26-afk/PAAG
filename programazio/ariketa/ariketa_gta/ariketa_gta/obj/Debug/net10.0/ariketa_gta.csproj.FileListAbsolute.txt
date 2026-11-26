@@ -1,0 +1,15 @@
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\bin\Debug\net10.0\ariketa_gta.exe
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\bin\Debug\net10.0\ariketa_gta.deps.json
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\bin\Debug\net10.0\ariketa_gta.runtimeconfig.json
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\bin\Debug\net10.0\ariketa_gta.dll
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\bin\Debug\net10.0\ariketa_gta.pdb
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\ariketa_gta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\ariketa_gta.AssemblyInfoInputs.cache
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\ariketa_gta.AssemblyInfo.cs
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\ariketa_gta.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\ariketa_gta.dll
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\refint\ariketa_gta.dll
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\ariketa_gta.pdb
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\ariketa_gta.genruntimeconfig.cache
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\ref\ariketa_gta.dll
+C:\Users\user\Documents\2 ebaulaketa\programazio\ariketa\ariketa_gta\ariketa_gta\obj\Debug\net10.0\ariketa_.CDE9DBAC.Up2Date

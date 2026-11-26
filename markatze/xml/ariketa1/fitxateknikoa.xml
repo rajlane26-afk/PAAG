@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pelikula_kritikak>
+    <kritika id="K-001">
+        <!-- 1. ATALA: Pelikularen Fitxa Teknikoa -->
+        <fitxa_teknikoa>
+            <izenburua>Pinocho de Guillermo del Toro</izenburua>
+            
+            <zuzendaritza>
+                <zuzendaria>Guillermo del Toro</zuzendaria>
+                <zuzendaria>Mark Gustafson</zuzendaria>
+            </zuzendaritza>
+            
+            <herrialdea>Estados Unidos</herrialdea>
+            <urtea>2022</urtea>
+            <estreinaldi_data>2022-11-25</estreinaldi_data>
+            
+            <generoak>
+                <generoa>Drama</generoa>
+                <generoa>Fantástico</generoa>
+            </generoak>
+            
+            <gidoia jatorrizko_istorioa="Carlo Collodi">
+                <gidoilaria>Guillermo del Toro</gidoilaria>
+                <gidoilaria>Patrick McHale</gidoilaria>
+            </gidoia>
+            
+            <iraupena unitatea="min">117</iraupena>
+            
+            <sinopsia>Durante el auge del fascismo en la Italia de Mussolini, un niño de madera resucitado por arte de magia lucha por estar a la altura de las expectativas de su padre.</sinopsia>
+            
+            
+        </fitxa_teknikoa>
+
+        
+</pelikula_kritikak>

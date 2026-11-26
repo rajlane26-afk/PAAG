@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoNova | Kontzesionarioa</title>
+    <link rel="stylesheet" href="estiloak.css">
+</head>
+<body>
+    <header class="goiburua">
+        <a class="logoa" href="#"><span class="logo-marka">A</span> AUTONOVA</a>
+        <nav><a href="#inbentarioa">Inbentarioa</a><a href="#berria">Autoa gehitu</a></nav>
+        <span class="etiketa">XML KUDEAKETA</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-testua">
+                <p class="azpititulua">ZURE KONTZESIONARIO DIGITALA</p>
+                <h1>Aurkitu zure<br><em>hurrengo autoa.</em></h1>
+                <p class="hero-deskribapena">Kudeatu zure ibilgailuen inbentarioa modu errazean. Gehitu autoak, kontsultatu haien datuak eta esportatu katalogoa XML formatuan.</p>
+                <a class="esteka-nagusia" href="#inbentarioa">Inbentarioa ikusi <span>↘</span></a>
+            </div>
+            <div class="hero-irudia">
+                <div class="zirkulua"></div>
+                <div class="auto-irudia">🚘</div>
+                <div class="irudi-oin-oharra"><strong>IBILGAILUEN INBENTARIOA</strong><span>XML + XSD bidez antolatuta</span></div>
+            </div>
+        </section>
+
+        <section class="estatistikak">
+            <div><span class="estatistika-izena">ERREGISTRATUTAKO IBILGAILUAK</span><strong id="autoKopurua">0</strong></div>
+            <div><span class="estatistika-izena">MARKA DESBERDINAK</span><strong id="markaKopurua">0</strong></div>
+            <div><span class="estatistika-izena">URTERIK BERRIENA</span><strong id="urteBerriena">—</strong></div>
+        </section>
+
+        <section class="atala" id="inbentarioa">
+            <div class="atal-goiburua">
+                <div><p class="azpititulua">KATALOGOA</p><h2>Ibilgailuen inbentarioa</h2></div>
+                <button class="botoia botoia-iluna" id="esportatu">↓ XML esportatu</button>
+            </div>
+            <div class="tresna-barra">
+                <input type="search" id="bilatu" placeholder="Bilatu marka edo modeloaren arabera...">
+                <select id="motaIragazkia">
+                    <option value="">Mota guztiak</option>
+                    <option>Turismoa</option><option>Kamioia</option><option>Furgoneta</option>
+                    <option>Kirol-autoa</option><option>SUva</option><option>Motorra</option>
+                </select>
+                <label class="inportatu-botoia">↑ XML inportatu<input type="file" id="inportatu" accept=".xml,text/xml"></label>
+            </div>
+            <div class="taula-bilgarria">
+                <table>
+                    <thead><tr><th>IBILGAILUA</th><th>MOTA</th><th>KILOMETRAJEA</th><th>URTEA</th><th></th></tr></thead>
+                    <tbody id="autoZerrenda"></tbody>
+                </table>
+                <div class="hutsik" id="hutsik"><span>🚗</span><strong>Oraindik ez dago ibilgailurik</strong><p>Gehitu zure lehen autoa beheko formularioa erabiliz.</p></div>
+            </div>
+            <p class="ohar-txikia">Aldaketak automatikoki gordetzen dira nabigatzaile honetan. XML esportatu botoia erabiliz, fitxategia zure ordenagailuan gorde dezakezu.</p>
+        </section>
+
+        <section class="gehitu-atala" id="berria">
+            <div class="gehitu-sarrera">
+                <p class="azpititulua">ERREGISTRO BERRIA</p>
+                <h2>Gehitu<br><em>ibilgailu bat.</em></h2>
+                <p>Bete autoaren datuak. Inbentarioan gehituko da eta XML formatuan esportatu ahal izango duzu.</p>
+                <div class="eskema-oharra"><span>〈/〉</span><div><strong>XML + XSD</strong><small>Datu egituratuak eta antolatuak</small></div></div>
+            </div>
+            <form id="formularioa">
+                <div class="form-goiburua"><strong>Ibilgailuaren datuak</strong><span>* Derrigorrezko eremuak</span></div>
+                <div class="form-sareta">
+                    <label>Marka *<input id="marka" required maxlength="40" placeholder="Adib. BMW"></label>
+                    <label>Modeloa *<input id="modeloa" required maxlength="50" placeholder="Adib. Serie 3"></label>
+                    <label>Ibilgailu mota *
+                        <select id="mota" required>
+                            <option value="">Aukeratu mota bat</option>
+                            <option>Turismoa</option><option>Kamioia</option><option>Furgoneta</option>
+                            <option>Kirol-autoa</option><option>SUva</option><option>Motorra</option>
+                        </select>
+                    </label>
+                    <label>Kilometrajea (km) *<input id="kilometrajea" type="number" min="0" step="1" required placeholder="Adib. 85000"></label>
+                    <label>Matrikulazio-urtea *<input id="urteak" type="number" min="1900" required placeholder="Adib. 2020"></label>
+                </div>
+                <p class="mezu-formularioa" id="mezua" aria-live="polite"></p>
+                <button class="botoia botoia-berdea" type="submit">+ Gehitu inbentariora</button>
+            </form>
+        </section>
+    </main>
+
+    <footer><a class="logoa" href="#"><span class="logo-marka">A</span> AUTONOVA</a><span>Kontzesionario digitala · XML eta XSD proiektua</span></footer>
+    <script src="aplikazioa.js"></script>
+</body>
+</html>

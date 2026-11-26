@@ -1,0 +1,27 @@
+AUTONOVA - AUTOEN KONTZESIONARIOA
+
+NOLA IREKI:
+1. Deskargatu ZIP fitxategia eta deskonprimitu.
+2. Ireki Visual Studio Code.
+3. Aukeratu Fitxategia -> Ireki karpeta.
+4. Hautatu AutoNova_kontzesionarioa karpeta.
+5. Ireki index.html nabigatzailean (Live Server luzapena erabil dezakezu).
+
+NOLA ERABILI:
+- Bete formularioa auto berri bat gehitzeko.
+- Bilaketa erabiliz marka edo modeloaren arabera bilatu.
+- Mota-iragazkia erabiliz auto mota aukeratu.
+- Ezabatu botoiarekin ibilgailu bat kendu.
+- XML esportatu botoiarekin prueba.xml deskargatu.
+- XML inportatu botoiarekin aurretik gordetako XML fitxategia kargatu.
+
+FITXATEGIAK:
+- index.html: web-orriaren egitura.
+- estiloak.css: diseinua eta koloreak.
+- aplikazioa.js: formularioa, inbentarioa eta XML inportazioa/esportazioa.
+- prueba.xml: adibideko autoen datuak.
+- autoak.xsd: XML fitxategiaren egitura eta arauak.
+
+OHARRA:
+Autoak automatikoki gordetzen dira nabigatzailearen biltegian. Horrek ez du automatikoki aldatzen Visual Studio Code-ko prueba.xml fitxategia. XML esportatu botoia sakatu behar duzu fitxategi eguneratua deskargatzeko.
+Web-orriak XMLaren oinarrizko egitura egiaztatzen du inportatzean, baina ez du XSD balidazio osoa egiten nabigatzailean. Horretarako, erabili XML/XSD balidatzaile bat edo Visual Studio Code-ko XML tresna bat.

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Ariketa_gta_Rida_Ajlane_Touhane/1.0.0": {
+        "runtime": {
+          "Ariketa_gta_Rida_Ajlane_Touhane.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ariketa_gta_Rida_Ajlane_Touhane/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
